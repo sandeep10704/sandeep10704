@@ -41,40 +41,73 @@ I'm a **Computer Science student** at SRM University with a deep passion for tur
 
 ---
 
+
 ## 🚀 Featured Projects
-*Here are some of the projects I'm most proud of.*
+*Building intelligent applications at the intersection of AI, backend engineering, and research.*
 
 <table width="100%">
   <tr>
     <td width="50%" valign="top">
-      <h3>🔢 Dynamic Quiz Generator</h3>
-      <p>A full-stack web application that allows users to generate and take quizzes on various topics, with real-time scoring.</p>
-      <strong>Tech:</strong> <code>React</code>, <code>Spring Boot</code>, <code>PostgreSQL</code><br><br>
-      <a href="[LINK_TO_REPO]" target="_blank">🔗 View Code</a>
-      <a href="[LINK_TO_DEMO]" target="_blank">🚀 Live Demo</a>
+      <h3>🎙️ Conversa AI</h3>
+      <p>An agentic conversational intelligence platform that listens to technical discussions, transcribes speech, understands context, and generates role-aware suggestions in real time.</p>
+      <strong>Tech:</strong><br>
+      <code>Python</code> <code>FastAPI</code> <code>LangGraph</code> <code>Kafka</code> <code>PostgreSQL</code> <code>Whisper</code> <code>Docker</code>
+      <br><br>
+      <a href="https://github.com/sandeep10704/conversa-ai">🔗 View Repository</a>
     </td>
     <td width="50%" valign="top">
-      <h3>🧠 Fake News Detection</h3>
-      <p>An NLP model trained to classify news articles as real or fake with high accuracy, using deep learning techniques.</p>
-      <strong>Tech:</strong> <code>TensorFlow</code>, <code>Keras</code>, <code>Scikit-learn</code>, <code>Python</code><br><br>
-      <a href="[LINK_TO_REPO]" target="_blank">🔗 View Code</a>
+      <h3>🤖 AI Interview Preparation Platform</h3>
+      <p>A full-stack AI-powered interview platform for technical, HR, and coding assessments, featuring adaptive AI-generated questions, real-time interview sessions, and coding environments.</p>
+      <strong>Tech:</strong><br>
+      <code>FastAPI</code> <code>LangChain</code> <code>LangGraph</code> <code>React 19</code> <code>Redux Toolkit</code> <code>Firebase</code> <code>WebSockets</code>
+      <br><br>
+      <a href="https://github.com/sandeep10704/aiInterviewPreparation">🔗 Backend</a> |
+      <a href="https://github.com/sandeep10704/interviewPreparationFrontend">🎨 Frontend</a>
     </td>
   </tr>
+
   <tr>
     <td width="50%" valign="top">
-      <h3>💬 Real-Time Chat App</h3>
-      <p>A responsive chat application demonstrating real-time communication using WebSockets for an instant messaging experience.</p>
-      <strong>Tech:</strong> <code>React</code>, <code>Spring Boot</code>, <code>WebSockets</code><br><br>
-      <a href="[LINK_TO_REPO]" target="_blank">🔗 View Code</a>
+      <h3>🚀 Lenny Growth Assistant</h3>
+      <p>A full-stack AI advisory platform using RAG to deliver context-grounded product and growth recommendations, generate essays, and build interactive digital artifacts.</p>
+      <strong>Tech:</strong><br>
+      <code>React</code> <code>TypeScript</code> <code>FastAPI</code> <code>RAG</code> <code>ChromaDB</code> <code>PostgreSQL</code> <code>Ollama</code>
+      <br><br>
+      <a href="https://github.com/sandeep10704/TheLennyGrowthAssistant">🔗 View Repository</a>
     </td>
     <td width="50%" valign="top">
-      <h3>🔐 Crypto Algorithm Toolkit</h3>
-      <p>A command-line tool implementing Elliptic Curve Cryptography (ECC) and RSA for educational and demonstration purposes.</p>
-      <strong>Tech:</strong> <code>Java</code>, <code>Cryptography</code><br><br>
-      <a href="[LINK_TO_REPO]" target="_blank">🔗 View Code</a>
+      <h3>🛒 Shoplite – Electronics E-commerce</h3>
+      <p>A full-stack electronics shopping platform with product browsing and a technology-focused content experience, built with a React frontend and Java Spring Boot backend.</p>
+      <strong>Tech:</strong><br>
+      <code>Java 21</code> <code>Spring Boot</code> <code>Spring Data JPA</code> <code>PostgreSQL</code> <code>React 19</code> <code>Redux Toolkit</code> <code>Material UI</code>
+      <br><br>
+      <a href="https://github.com/sandeep10704/ArthaServe">⚙️ Backend</a> |
+      <a href="https://github.com/sandeep10704/ArthaViz">🎨 Frontend</a>
+    </td>
+  </tr>
+
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🧬 Protein Centrality Regularization</h3>
+      <p>A research project proposing biologically informed edge regularization for Graph Attention Networks (GATv2) on protein structural graphs.</p>
+      <strong>Highlights:</strong> 58.00% ± 3.71% mean test accuracy across five seeds on ENZYMES.
+      <br><br>
+      <strong>Tech:</strong><br>
+      <code>Python</code> <code>PyTorch</code> <code>PyTorch Geometric</code> <code>GATv2</code> <code>BioPython</code>
+      <br><br>
+      <a href="https://github.com/sandeep10704/protein-centrality-regularization">🔗 View Repository</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🧠 Graph RAG MCQ Generator</h3>
+      <p>A knowledge graph-powered question generation system that uses document understanding and Graph RAG to generate contextual multiple-choice questions.</p>
+      <strong>Tech:</strong><br>
+      <code>Python</code> <code>FastAPI</code> <code>Neo4j</code> <code>LangChain</code> <code>LLMs</code>
+      <br><br>
+      <a href="https://github.com/sandeep10704/graph_rag">🔗 View Repository</a>
     </td>
   </tr>
 </table>
+
 
 ---
 
