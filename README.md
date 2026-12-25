@@ -91,7 +91,7 @@ I'm a **Computer Science student** at SRM University with a deep passion for tur
   <a href="https://github.com/sandeep10704/miniFinanceBackendProject">🔗 View Repository</a>
   </td>
 
-    <td width="50%" valign="top">
+  <td width="50%" valign="top">
       <h3>🛒 Shoplite – Electronics E-commerce</h3>
       <p>A full-stack electronics shopping platform with product browsing and a technology-focused content experience, built with a React frontend and Java Spring Boot backend.</p>
       <strong>Tech:</strong><br>
