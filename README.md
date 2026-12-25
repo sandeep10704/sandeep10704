@@ -81,14 +81,16 @@ I'm a **Computer Science student** at SRM University with a deep passion for tur
   </tr>
 
   <tr>
-    <td width="50%" valign="top">
-      <h3>🚀 Lenny Growth Assistant</h3>
-      <p>A full-stack AI advisory platform using RAG to deliver context-grounded product and growth recommendations, generate essays, and build interactive digital artifacts.</p>
-      <strong>Tech:</strong><br>
-      <code>React</code> <code>TypeScript</code> <code>FastAPI</code> <code>RAG</code> <code>ChromaDB</code> <code>PostgreSQL</code> <code>Ollama</code>
-      <br><br>
-      <a href="https://github.com/sandeep10704/TheLennyGrowthAssistant">🔗 View Repository</a>
-    </td>
+    
+  <td width="50%" valign="top">
+  <h3>💰 Finance Management Backend API</h3>
+  <p>A secure RESTful backend for personal finance management, supporting income and expense tracking, JWT authentication, role-based access control, dashboard analytics, filtering, pagination, and API rate limiting.</p>
+  <strong>Tech:</strong><br>
+  <code>Java 21</code> <code>Spring Boot</code> <code>Spring Data JPA</code> <code>PostgreSQL</code> <code>JWT</code> <code>Bucket4j</code> <code>Swagger</code>
+  <br><br>
+  <a href="https://github.com/sandeep10704/miniFinanceBackendProject">🔗 View Repository</a>
+  </td>
+
     <td width="50%" valign="top">
       <h3>🛒 Shoplite – Electronics E-commerce</h3>
       <p>A full-stack electronics shopping platform with product browsing and a technology-focused content experience, built with a React frontend and Java Spring Boot backend.</p>
