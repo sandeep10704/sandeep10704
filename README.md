@@ -122,6 +122,32 @@ I'm a **Computer Science student** at SRM University with a deep passion for tur
   </tr>
 </table>
 
+---
+
+---
+## 💻 Competitive Programming
+
+<p align="center">
+  <a href="https://leetcode.com/u/sandeep_0710/" target="_blank">
+    <img src="https://img.shields.io/badge/LeetCode-sandeep__0710-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode Profile"/>
+  </a>
+  <a href="https://codeforces.com/profile/saivenkatasandeep5" target="_blank">
+    <img src="https://img.shields.io/badge/Codeforces-saivenkatasandeep5-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" alt="Codeforces Profile"/>
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://leetcode.com/u/sandeep_0710/" target="_blank">
+    <img src="https://leetcard.jacoblin.cool/sandeep_0710?theme=dark&font=Fira+Code&ext=heatmap" alt="LeetCode Stats"/>
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://codeforces.com/profile/saivenkatasandeep5" target="_blank">
+    <img src="https://codeforces-readme-stats.vercel.app/api/card?username=saivenkatasandeep5" alt="Codeforces Stats"/>
+  </a>
+</p>
+
 
 ---
 
